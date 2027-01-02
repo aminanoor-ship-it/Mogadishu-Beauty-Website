@@ -58,7 +58,6 @@ export const Footer = ({ height }) => (
         </nav>
       </div>
     </div>
-    <p className="credits">Designed by <b>Amina Noor, Asiya Ibrahim, Nacima Maxmud, Ilhan Omar, Sacdio Osman, Faiza Ibrahim</b></p>
   </footer>
 );
 
